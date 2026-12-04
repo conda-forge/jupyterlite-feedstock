@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.8.7"
+  version: "0.8.8"
   python_check_max: "3.14"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/j/jupyterlite/jupyterlite-${{ version }}.tar.gz
-  sha256: 9491be103e0187459292f5c19b8ebb6592c945cb8b371e46b6ec29ca60725b0e
+  sha256: 13815e123d6681e383f45f4f1a38b9517c7520a41c1bc169b1aa6c1476b6c4ce
 
 build:
   number: 0
